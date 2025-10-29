@@ -1,0 +1,8 @@
+Video URL:
+https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/df8844f738b0fd89/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/df8844f738b0fd89/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Jw43BhyS/Toonworld4all-Pokemon-S16-E17-Saving-Braviary-720p-HEVC-10bit-JIO-WEB-DL-Multi-Audio-thumbnail.jpg
